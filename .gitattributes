@@ -1,0 +1,6 @@
+*.go linguist-language=Go
+*.ts linguist-language=TypeScript
+*.py linguist-language=Python
+*.rs linguist-language=Rust
+tools/** linguist-vendored
+assets/** linguist-vendored
