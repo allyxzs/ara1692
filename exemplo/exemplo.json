@@ -1,0 +1,44 @@
+{
+  "observations": [
+    {
+      "id": "obs-1",
+      "project": "River birds",
+      "species": "heron",
+      "verified": true,
+      "has_photo": true,
+      "has_location": true
+    },
+    {
+      "id": "obs-2",
+      "project": "River birds",
+      "species": "egret",
+      "verified": true,
+      "has_photo": true,
+      "has_location": false
+    },
+    {
+      "id": "obs-3",
+      "project": "River birds",
+      "species": "heron",
+      "verified": false,
+      "has_photo": false,
+      "has_location": true
+    },
+    {
+      "id": "obs-4",
+      "project": "Night sky",
+      "species": "meteor",
+      "verified": true,
+      "has_photo": true,
+      "has_location": true
+    },
+    {
+      "id": "obs-5",
+      "project": "Night sky",
+      "species": "meteor",
+      "verified": true,
+      "has_photo": true,
+      "has_location": true
+    }
+  ]
+}
