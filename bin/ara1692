@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$ROOT/bin/.ara1692-bin"
+export PATH="$HOME/go-toolchain/bin:$PATH"
+if [ ! -x "$BIN" ] || [ -n "$(find "$ROOT" -maxdepth 1 -name '*.go' -newer "$BIN" -print -quit)" ]; then
+  (cd "$ROOT" && go build -o "$BIN" .)
+fi
+exec "$BIN" "$@"
